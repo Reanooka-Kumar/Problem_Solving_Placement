@@ -28,8 +28,8 @@ public class Main {
 
             switch (choice) {
 
-                // 1. Add Student
-                case 1:
+                //Add student
+                case 1:   //adding the students
 
                     if (count == 100) {
                         System.out.println("Student array is full.");
@@ -44,8 +44,8 @@ public class Main {
                         break;
                     }
 
-                    // Check duplicate ID
-                    boolean duplicate = false;
+                    //Check duplicate ID
+                    boolean duplicate = false;    
 
                     for (int i = 0; i < count; i++) {
                         if (students[i].getId() == id) {
@@ -94,7 +94,7 @@ public class Main {
                     break;
 
 
-                // 2. Display All Students
+                //Display All Students
                 case 2:
 
                     if (count == 0) {
@@ -114,7 +114,7 @@ public class Main {
                     break;
 
 
-                // 3. Search Student
+                //Search Student
                 case 3:
 
                     System.out.print("Enter Student ID: ");
@@ -142,7 +142,7 @@ public class Main {
                     break;
 
 
-                // 4. Update Marks
+                //Update Marks
                 case 4:
 
                     System.out.print("Enter Student ID: ");
@@ -180,7 +180,7 @@ public class Main {
                     break;
 
 
-                // 5. Find Topper
+                //Find Topper
                 case 5:
 
                     if (count == 0) {
@@ -204,7 +204,7 @@ public class Main {
                     break;
 
 
-                // 6. Display Passed Students
+                //Display Passes Students
                 case 6:
 
                     if (count == 0) {
@@ -235,7 +235,7 @@ public class Main {
                     break;
 
 
-                // 7. Exit
+                //Exit
                 case 7:
 
                     System.out.println("Exiting Student Management System.");

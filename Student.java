@@ -64,7 +64,7 @@ public class Student {
         }
     }
 
-    // Display student details
+    
     public void display() {
         System.out.println("Student ID: " + id);
         System.out.println("Student Name: " + name);
@@ -78,7 +78,7 @@ public class Student {
         }
     }
 
-    // Check pass or fail
+    
     public boolean isPassed() {
         return marks >= 40;
     }
